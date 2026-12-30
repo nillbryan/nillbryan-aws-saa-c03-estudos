@@ -3,7 +3,7 @@
 **Autor:** Nill Bryan  
 **Baseado em:** Curso Marion Anesi | CloudForAll  
 **Objetivo:** Preparação para certificação AWS SAA-C03 + documentação pessoal  
-**Status:** 🚀 Em progresso - Estudando para prova
+**Status:** Preparação para a prova pausada. Material de estudo para revisão dos fundamentos.
 
 ---
 
@@ -31,7 +31,7 @@ Criei este repositório para:
 
 | Pasta | Conteúdo | Status |
 |-------|----------|--------|
-| `1_fundamentos_aws/` | Conceitos básicos, IAM, Free Tier, MFA | ⏳ Em progresso |
+| `1_fundamentos_aws/` | Conceitos básicos, IAM, Free Tier, MFA | Revisão pendente |
 | `2_redes_conectividade/` | VPC, Subnets, Security Groups, Route Tables, VPN | ⏳ Pendente |
 | `3_armazenamento_aws/` | S3, EBS, EFS, Glacier, Snowball | ⏳ Pendente |
 | `4_banco_dados_aws/` | RDS, DynamoDB, Aurora, ElastiCache | ⏳ Pendente |
